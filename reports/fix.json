@@ -1,0 +1,229 @@
+{
+  "site": "https://concrete.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/404/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/cart/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/checkout/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/my-account/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/my-account/lost-password/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-category/concrete-machinery/page/1/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/product/10-m-\u00a6-truck-mixer/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/180-m-\u00a6-h-batching-plant/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/8-m-\u00a6-h-mortar-pump/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/8-m-\u00a6-truck-mixer-dry/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-40-65-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-45-70-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-50-90-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-50-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-60-121-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-70-m-\u00a6-h/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/product/trailer-pump-75-120-m-\u00a6-h/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/shop/page/1/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "site": "https://concrete.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/agregat/",
+      "score": 94
+    },
+    {
+      "url": "/air/",
+      "score": 94
+    },
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/beton-precast/batako/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/box-culvert/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/cover-u-ditch/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/gravel/",
+      "score": 90
+    },
+    {
+      "url": "/beton-precast/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/kanstin/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/kusen/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/pagar-panel/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/patok/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/paving-block/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/pipa-drainase/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/pipa/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/plat/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/road-barrier/",
+      "score": 90
+    },
+    {
+      "url": "/beton-precast/roster/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/sheet-pile/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/tiang-listrik/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/tiang-pancang/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/tiang-pancang/spun-piles/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/tiang-pancang/square-piles/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/tiang-pancang/triangular-piles/",
+      "score": 94
+    },
+    {
+      "url": "/beton-precast/u-ditch/",
+      "score": 94
+    },
+    {
+      "url": "/campuran/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/batu-sikat/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/colored/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/engraved/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/exposed-aggregate/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/overlay/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/pattern-stamped/",
+      "score": 90
+    },
+    {
+      "url": "/decorative/pebble-wash-vs-exposed-aggregate/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/pebble-wash/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/polished/",
+      "score": 94
+    },
+    {
+      "url": "/decorative/stained/",
+      "score": 94
+    },
+    {
+      "url": "/fiber/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/counter-top/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/kursi/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/meja/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/sink-wastafel/",
+      "score": 94
+    },
+    {
+      "url": "/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/bobok/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/bongkar-dak/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/bongkar-lantai/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/bongkar/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/bor/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/coring-beton/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/cutting/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/dak/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/grinding/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/injeksi/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/poles-lantai/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/profil/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/trowel-lantai/",
+      "score": 94
+    },
+    {
+      "url": "/jasa/waterproofing-atap/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/bertulang/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/biasa/",
+      "score": 90
+    },
+    {
+      "url": "/jenis/hampa/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/massa/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/mortar/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/non-pasir/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/polimer/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/prategang/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/ringan/batako/",
+      "score": 90
+    },
+    {
+      "url": "/jenis/ringan/berserat/",
+      "score": 90
+    },
+    {
+      "url": "/jenis/ringan/clc/",
+      "score": 90
+    },
+    {
+      "url": "/jenis/ringan/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/serat/",
+      "score": 94
+    },
+    {
+      "url": "/jenis/siklop/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/batching-plant/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/concrete-pump/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/mortar-pump/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/placing-boom/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/trailer-pump/",
+      "score": 94
+    },
+    {
+      "url": "/mesin/truck-mixer/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen/cetak/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen/panel/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen/tempel/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen/ukir/",
+      "score": 94
+    },
+    {
+      "url": "/our-teachers/",
+      "score": 91
+    },
+    {
+      "url": "/product-category/concrete-machinery/batching-plant/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/concrete-machinery/concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product-category/concrete-machinery/",
+      "score": 81
+    },
+    {
+      "url": "/product-category/concrete-machinery/mortar-pump/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/concrete-machinery/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/product-category/concrete-machinery/placing-boom/",
+      "score": 91
+    },
+    {
+      "url": "/product-category/concrete-machinery/trailer-pump/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/concrete-machinery/truck-mixer/",
+      "score": 85
+    },
+    {
+      "url": "/product/18-m-placing-boom/",
+      "score": 91
+    },
+    {
+      "url": "/product/28-m-placing-boom/",
+      "score": 91
+    },
+    {
+      "url": "/product/33-m-placing-boom/",
+      "score": 91
+    },
+    {
+      "url": "/product/35-2-m-placing-boom/",
+      "score": 91
+    },
+    {
+      "url": "/product/37-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/43-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/47-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/49-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/52-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/53-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/56-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/product/62-m-concrete-pump/",
+      "score": 91
+    },
+    {
+      "url": "/produk/",
+      "score": 87
+    },
+    {
+      "url": "/proyek/bendungan/",
+      "score": 94
+    },
+    {
+      "url": "/proyek/",
+      "score": 90
+    },
+    {
+      "url": "/proyek/industri/",
+      "score": 94
+    },
+    {
+      "url": "/proyek/jalan-raya/",
+      "score": 94
+    },
+    {
+      "url": "/proyek/jembatan/",
+      "score": 94
+    },
+    {
+      "url": "/proyek/lainnya/",
+      "score": 90
+    },
+    {
+      "url": "/proyek/perumahan-komersial/",
+      "score": 94
+    },
+    {
+      "url": "/proyek/terowongan-penambangan/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-125/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-150/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-175/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-200/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-225/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-250/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-275/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-300/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-325/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-350/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-375/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-400/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-425/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-450/",
+      "score": 94
+    },
+    {
+      "url": "/ready-mix/k-500/",
+      "score": 94
+    },
+    {
+      "url": "/semen/",
+      "score": 94
+    },
+    {
+      "url": "/shop/",
+      "score": 87
+    },
+    {
+      "url": "/shop/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/tiang/grc/",
+      "score": 94
+    },
+    {
+      "url": "/tiang/",
+      "score": 94
+    },
+    {
+      "url": "/tiang/kolom/",
+      "score": 90
+    },
+    {
+      "url": "/tiang/pilar-saka/",
+      "score": 94
+    },
+    {
+      "url": "/waterproofing/",
+      "score": 94
+    }
+  ]
+}
